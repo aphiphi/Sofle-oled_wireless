@@ -103,14 +103,14 @@
 
         layer_4 {
             bindings = <
-&kp F7    &kp F8         &kp F9    &kp F10        &kp F11    &kp F12                             &trans  &trans  &trans  &trans  &trans  &trans
-&kp BSLH  &kp LBKT       &kp RBKT  &kp LG(LS(S))  &kp TILDE  &kp LC(NUMBER_1)                    &trans  &trans  &trans  &trans  &trans  &trans
-&trans    &kp PAGE_UP    &trans    &trans         &trans     &kp CAPS                            &trans  &trans  &trans  &trans  &trans  &trans
-&trans    &kp PAGE_DOWN  &trans    &trans         &trans     &trans            &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                         &trans    &trans         &trans     &trans            &trans    &trans  &trans  &trans  &trans  &trans
+&kp F7    &kp F8    &kp F9         &kp F10        &kp F11    &kp F12                    &trans  &trans  &trans  &trans  &trans  &trans
+&kp CAPS  &kp LBKT  &kp RBKT       &kp BACKSLASH  &kp TILDE  &trans                     &trans  &trans  &trans  &trans  &trans  &trans
+&trans    &trans    &kp PAGE_DOWN  &kp PAGE_UP    &trans     &trans                     &trans  &trans  &trans  &trans  &trans  &trans
+&trans    &trans    &trans         &trans         &trans     &trans   &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                    &trans         &trans         &trans     &trans   &trans    &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&inc_dec_kp GREATER_THAN LESS_THAN>;
+            sensor-bindings = <&inc_dec_kp (LS(PAGE_UP)) LS(PAGE_DOWN)>;
         };
 
         L4 {
